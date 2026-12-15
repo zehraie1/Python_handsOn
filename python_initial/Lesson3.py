@@ -54,5 +54,5 @@ calori_calculater(600)
 calori_calculater(1200)
 calori_calculater(800)
 
-sum1= calculation.calculate_sum(7,6)
+sum1= calculation.calculate_sum(7, 6)
 print(f"Sum: {sum1}")
